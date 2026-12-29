@@ -38,7 +38,7 @@ const shopContent = {
     reviewList.replaceChildren();
     shopContent.reviews.forEach(r => card(reviewList, r.name, r.text));
   }
-  document.getElementById('giftRequest').addEventListener('click', () => {
+  document.getElementById('giftRequest')?.addEventListener('click', () => {
     const item = document.querySelector('#requestForm [name=item]');
     if (!item.value) item.value = 'Подарунковий набір';
   });
