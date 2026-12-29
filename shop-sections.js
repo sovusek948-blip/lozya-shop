@@ -14,13 +14,6 @@ const shopContent = {
   const monthIndex = month.getMonth();
   const days = new Date(year, monthIndex + 1, 0).getDate();
   const today = month.getDate();
-  const monthName = new Intl.DateTimeFormat('uk-UA', { month: 'long', year: 'numeric' }).format(month);
-  document.getElementById('promoMonth').textContent = monthName;
-  const progress = document.getElementById('monthProgress');
-  progress.style.width = (today / days * 100) + '%';
-  progress.parentElement.setAttribute('aria-valuenow', String(today));
-  progress.parentElement.setAttribute('aria-valuemax', String(days));
-  document.getElementById('monthDates').textContent = today + ' / ' + days + ' днів';
   const localDate = d => d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
   const first = localDate(new Date(year, monthIndex, 1));
   const last = localDate(new Date(year, monthIndex + 1, 0));
@@ -45,6 +38,10 @@ const shopContent = {
     reviewList.replaceChildren();
     shopContent.reviews.forEach(r => card(reviewList, r.name, r.text));
   }
+  document.getElementById('giftRequest').addEventListener('click', () => {
+    const item = document.querySelector('#requestForm [name=item]');
+    if (!item.value) item.value = 'Подарунковий набір';
+  });
   document.getElementById('reviewForm').addEventListener('submit', e => {
     e.preventDefault();
     const data = new FormData(e.currentTarget);

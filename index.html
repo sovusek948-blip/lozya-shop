@@ -55,19 +55,22 @@ body.menu-open{overflow:hidden}
 </style>
 </head>
 <body>
-<header class="top"><div class="shell topin"><button class="menu-toggle" id="menuToggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="shopDrawer"><span></span><span></span><span></span></button><a class="logo" href="#top" aria-label="Lozya Shop — на головну"><span class="logo-icon"><img src="./icon.svg" alt="" width="36" height="36"></span>Lozya Shop</a><nav class="links"><a href="#catalog">Каталог</a><a href="#promotions">Акції місяця</a><a href="#reviews">Відгуки</a><a href="#contact">Контакт</a><a class="social" id="instagramTop" href="#contact">Instagram ↗</a><a href="./admin.html" aria-label="Керування магазином">Керівник</a></nav></div></header>
-<div class="drawer-shade" id="drawerShade" hidden><aside class="drawer" id="shopDrawer" role="dialog" aria-modal="true" aria-label="Меню магазину"><div class="drawer-head">Lozya Shop <button class="drawer-close" id="drawerClose" type="button" aria-label="Закрити меню">×</button></div><nav><a href="#top">Головна</a><a href="#catalog">Каталог</a><a href="#promotions">Акції місяця</a><a href="#reviews">Відгуки</a><a href="#contact">Залишити запит</a><a href="https://wa.me/380663976769" target="_blank" rel="noopener">Підтримка WhatsApp</a><button class="drawer-install" id="drawerInstall" type="button">Встановити магазин</button><a href="./admin.html">Керівник</a></nav></aside></div>
+<header class="top"><div class="shell topin"><button class="menu-toggle" id="menuToggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="shopDrawer"><span></span><span></span><span></span></button><a class="logo" href="#top" aria-label="Lozya Shop — на головну"><span class="logo-icon"><img src="./icon.svg" alt="" width="36" height="36"></span>Lozya Shop</a><nav class="links"><a href="#catalog">Каталог</a><a href="#promotions">Акції місяця</a><a href="#gifts">Подарункові набори</a><a href="#reviews">Відгуки</a><a href="#contact">Контакт</a><a class="social" id="instagramTop" href="#contact">Instagram ↗</a><a href="./admin.html" aria-label="Керування магазином">Керівник</a></nav></div></header>
+<div class="drawer-shade" id="drawerShade" hidden><aside class="drawer" id="shopDrawer" role="dialog" aria-modal="true" aria-label="Меню магазину"><div class="drawer-head">Lozya Shop <button class="drawer-close" id="drawerClose" type="button" aria-label="Закрити меню">×</button></div><nav><a href="#top">Головна</a><a href="#catalog">Каталог</a><a href="#promotions">Акції місяця</a><a href="#gifts">Подарункові набори</a><a href="#reviews">Відгуки</a><a href="#contact">Залишити запит</a><a href="https://wa.me/380663976769" target="_blank" rel="noopener">Підтримка WhatsApp</a><button class="drawer-install" id="drawerInstall" type="button">Встановити магазин</button><a href="./admin.html">Керівник</a></nav></aside></div>
 <main id="top" class="shell">
  <section class="hero"><div class="hero-copy"><img class="hero-logo" src="./brand-logo.svg" alt="Lozya Shop"><h1>Твоя наступна<br>улюблена річ.</h1><p>Магазин зараз готується до запуску. Напиши нам, що шукаєш, — відповімо в Instagram Direct.</p><div class="hero-actions"><a class="primary" id="heroInstagram" href="#contact">Перейти в Instagram ↗</a><button class="install-btn" id="installShop" type="button">↓ Встановити магазин</button></div></div></section>
  <section id="catalog"><div class="section-head"><div><h2>Каталог</h2><p>Товари Lozya Shop.</p></div></div><div id="catalogItems" class="empty"><div class="empty-icon" aria-hidden="true"><img src="./icon.svg" alt="" width="36" height="36"></div><h3>Каталог скоро відкриється</h3><p>Поки товарів немає. Можеш залишити запит — ми зв’яжемося з тобою через Instagram.</p><a class="outline" href="#contact">Залишити запит ↓</a></div></section>
  
 <section id="promotions">
  <div class="section-head"><div><h2>Акції місяця</h2><p>Пропозиції Lozya Shop протягом місяця.</p></div></div>
- <div class="month-panel"><div class="month-label"><span id="promoMonth"></span><span id="monthDates"></span></div>
- <div class="month-track" role="progressbar" aria-label="Минуло днів місяця" aria-valuemin="0" aria-valuenow="0" aria-valuemax="31"><div class="month-fill" id="monthProgress"></div></div>
- <div class="small">Шкала поточного місяця</div></div>
  <div class="section-grid" id="promoList"><article class="info section-card"><h3>Наразі немає акцій</h3><p>Нові пропозиції з’являться тут.</p></article></div>
 </section>
+
+<section id="gifts">
+ <div class="section-head"><div><h2>Подарункові набори</h2><p>Набори для подарунка від Lozya Shop.</p></div></div>
+ <div class="info section-card"><h3>Підберемо набір разом</h3><p>Напиши, для кого подарунок і який маєш бюджет.</p><a class="outline" id="giftRequest" href="#contact" style="margin-top:14px">Запитати про набір ↓</a></div>
+</section>
+
 <section id="reviews">
  <div class="section-head"><div><h2>Відгуки</h2><p>Що кажуть покупці Lozya Shop.</p></div></div>
  <div class="section-grid" id="reviewList"><article class="info section-card"><h3>Поки немає відгуків</h3><p>Поділися враженням про покупку.</p></article></div>
